@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">GPX Route</string>
+    <string name="app_subtitle">Cooldown-aware routing &amp; town builder</string>
+    <string name="version_badge">V14</string>
+    <string name="tab_optimizer">Optimizer</string>
+    <string name="tab_town_feed">Town &amp; Feed</string>
+    <string name="theme_button">Theme</string>
+    <string name="cd_theme_icon">Customize wallpaper theme</string>
+    <string name="cd_open_file">Choose GPX or text file</string>
+    <string name="cd_clear_start_pin">Clear start coordinate pin</string>
+    <string name="cd_route_map">Interactive GPX route plot showing stops and cooldown hops</string>
+    <string name="cd_copy_gpx">Copy GPX XML to clipboard</string>
+    <string name="cd_share_gpx">Share GPX file</string>
+    <string name="cd_download_gpx">Save GPX file</string>
+    <string name="osm_attribution">Geographic data © OpenStreetMap contributors (ODbL).</string>
+</resources>

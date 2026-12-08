@@ -1,0 +1,6 @@
+{
+  "name": "GPX Route",
+  "description": "Cooldown-aware GPX route optimizer, interactive map analyzer, and town POI & feed route builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
